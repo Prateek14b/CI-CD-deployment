@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+pytest
+httpx #this is the HTTP client TestClient uses under the hood to make fake requests to my app
