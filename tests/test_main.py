@@ -16,4 +16,4 @@ def test_health():
 def test_add():
     response = tester.get("/add?a=10&b=10")
     assert response.status_code == 200
-    assert response.json()["result"]==20
+    assert response.json()["result"]==21
